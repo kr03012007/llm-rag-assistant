@@ -1,0 +1,5 @@
+venv
+temp-repo
+data
+__pycache__
+*.pyc

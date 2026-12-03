@@ -1,0 +1,3 @@
+bentoml==1.2.0
+scikit-learn
+numpy
